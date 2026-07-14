@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LPについて、考えたこと</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kurenaido&family=Noto+Serif+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper: #F6F4EF;
+  --ink: #2A2A28;
+  --ink-soft: #5A5852;
+  --teal: #3F6B63;
+  --teal-soft: #E4ECE9;
+  --line: #DAD5C8;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{
+  font-family:'Noto Serif JP',serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:2.1;
+  font-weight:400;
+  font-size:15px;
+}
+.page{max-width:640px;margin:0 auto;padding:80px 28px 120px;}
+
+.date{font-family:'Zen Kurenaido',sans-serif;font-size:13px;color:var(--ink-soft);margin-bottom:6px;}
+.to{font-family:'Zen Kurenaido',sans-serif;font-size:13px;color:var(--ink-soft);margin-bottom:48px;}
+
+h1{
+  font-size:24px;font-weight:600;line-height:1.7;margin-bottom:44px;
+  padding-bottom:20px;border-bottom:1px solid var(--line);
+}
+
+p{margin-bottom:26px;color:var(--ink);}
+p.soft{color:var(--ink-soft);font-size:14px;}
+
+.aside{
+  font-family:'Zen Kurenaido',sans-serif;
+  font-size:13px;color:var(--teal);
+  border-left:2px solid var(--teal);
+  padding:4px 0 4px 16px;
+  margin:8px 0 32px;
+}
+
+/* 手描き風スケッチ */
+.sketch{
+  margin:40px 0 44px;
+  padding:28px 24px;
+  background:var(--teal-soft);
+  border-radius:2px;
+}
+.sketch-label{font-family:'Zen Kurenaido',sans-serif;font-size:12px;color:var(--teal);margin-bottom:16px;}
+.sketch svg{width:100%;height:auto;display:block;}
+
+/* 区切り */
+.break{
+  text-align:center;color:var(--ink-soft);font-size:13px;
+  margin:56px 0;letter-spacing:0.3em;
+}
+
+/* 見積もりの余白メモ */
+.note-box{
+  border:1px solid var(--line);
+  padding:24px 26px;
+  margin:36px 0;
+  font-size:14px;
+  color:var(--ink-soft);
+  background:rgba(255,255,255,0.4);
+}
+.note-box .figure{font-family:'Zen Kurenaido',sans-serif;font-size:20px;color:var(--ink);margin:8px 0;}
+
+.sign{margin-top:64px;}
+.sign-name{font-family:'Zen Kurenaido',sans-serif;font-size:15px;}
+.sign-role{font-size:12px;color:var(--ink-soft);margin-top:4px;}
+
+@media(max-width:520px){
+  .page{padding:56px 20px 90px;}
+  h1{font-size:20px;}
+}
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <p class="date">2026.07.14</p>
+  <p class="to">gaido 様</p>
+
+  <h1>LPについて、考えたこと</h1>
+
+  <p>
+    渋谷です。まだご返信をいただいていない段階で恐縮ですが、募集文を読んで実際に考えたことを、整った提案書というより、メモに近い形でまとめてみました。判断材料の一つとしていただければと思い、勝手ながらお送りします。
+  </p>
+
+  <p>
+    正直に書きます。今回の応募文を作るとき、いつも使っている構成のテンプレートに当てはめようとして、一度手を止めました。募集文の中にある「定型文はすぐに分かる」という一文を読んで、そのまま当てはめるのは失礼だと思ったからです。なので、これも含めて、今回はできるだけ自分の言葉で書いています。
+  </p>
+
+  <p class="soft">
+    Instagram（shimugyogyo）、拝見しました。
+  </p>
+
+  <p>
+    投稿を見ていて印象に残ったのは、魚そのものより、餌をやる手や水槽を掃除している時間帯の写真でした。派手さはないけれど、毎日同じことを丁寧に続けている感じが伝わってきて、これは「養殖業のホームページ」というより「この人たちがやっている仕事」として見せる方が合っているのではないかと思いました。
+  </p>
+
+  <div class="aside">
+    整った「養魚場紹介サイト」ではなく、日々の作業が積み重なった先にある信頼、みたいなものを見せたい
+  </div>
+
+  <p>
+    5ページ以上とのことなので、情報を分類して並べるだけの構成にはしたくないです。たとえば、トップページで最初に見せるのは魚でも施設でもなく、その「手を動かしている時間」だとしたら、そこから先の読み進め方も変わってくると思っています。ラフに、こんな流れを考えました。
+  </p>
+
+  <div class="sketch">
+    <p class="sketch-label">頭の中にある流れ（ラフ）</p>
+    <svg viewBox="0 0 560 200" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 20 40 Q 40 30 70 38" stroke="#2A2A28" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <text x="20" y="65" font-family="Zen Kurenaido" font-size="13" fill="#2A2A28">日々の手仕事（TOP）</text>
+
+      <path d="M 90 90 Q 110 80 140 88" stroke="#2A2A28" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <text x="90" y="115" font-family="Zen Kurenaido" font-size="13" fill="#2A2A28">育てているもの・こだわり</text>
+
+      <path d="M 170 140 Q 190 130 220 138" stroke="#2A2A28" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+      <text x="170" y="165" font-family="Zen Kurenaido" font-size="13" fill="#2A2A28">見学・取引の案内</text>
+
+      <path d="M40 55 C 40 75, 100 75, 100 100" stroke="#3F6B63" stroke-width="1.2" fill="none" stroke-dasharray="3 4"/>
+      <path d="M120 105 C 120 125, 180 125, 180 150" stroke="#3F6B63" stroke-width="1.2" fill="none" stroke-dasharray="3 4"/>
+    </svg>
+  </div>
+
+  <p>
+    まだ写真や文章を拝見していない段階なので、これはあくまで頭の中のイメージです。実際にお預かりする写真・文章を見てから、もう少し具体的な構成案にできればと思っています。
+  </p>
+
+  <div class="break">・・・</div>
+
+  <p>
+    正直なところ、今回の案件はLP1本の話というより、その先の管理システムの話を含めてのお付き合いになるかどうかだと理解しています。なので、今の段階で大きな提案を固めてしまうより、こちらの理解にズレがないかを、まずはこの文章で確認していただければと思っています。
+  </p>
+
+  <p>
+    選考の判断材料の一つとして見ていただければ十分です。もし何か引っかかる点や、認識が違う部分があれば、率直に教えていただけると助かります。
+  </p>
+
+  <div class="note-box">
+    費用について、今の段階ではまだ精緻な見積もりを出せる情報がないため、ラフな目安として書いておきます。
+    <div class="figure">10万円 〜 15万円程度</div>
+    デザイン・コーディング一式を想定した場合の幅です。実際の構成・ページ量が固まった時点で、改めてきちんとした金額をお出しします。
+  </div>
+
+  <p>
+    長くなりましたが、読んでいただきありがとうございます。今回の件に限らず、率直にやり取りできる相手を探されているとのことでしたので、こちらも取り繕わずに書きました。ご検討のほど、よろしくお願いいたします。
+  </p>
+
+  <div class="sign">
+    <p class="sign-name">渋谷</p>
+    <p class="sign-role">Kairos</p>
+  </div>
+
+</div>
+
+</body>
+</html>
